@@ -1,0 +1,6 @@
+user=int(input("enter the number: "))
+reminder = user % 2
+if reminder == 0:
+    print(user,"is an even number")
+else:
+    print(user,"is an odd number")
